@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "pykava2"
+version = "0.1.0"
+description = "A python client for the Kava blockchain."
+authors = ["rhuairahrighairidh"]
+license = "apache-v2"
+
+[tool.poetry.scripts]
+proto-gen = "scripts.proto_gen:main"
+proto-fetch = "scripts.proto_fetch:main"
+example = "pykava2.client:run_example"
+
+
+[tool.poetry.dependencies]
+python = "^3.9"
+grpcio = "^1.41.1"
+
+[tool.poetry.dev-dependencies]
+grpcio-tools = "^1.41.1"
+requests = "^2.26.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
