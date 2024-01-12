@@ -8,13 +8,9 @@ version = "0.1.0"
 
 [tool.poetry.dependencies]
 betterproto = {version = "v2.0.0b6", extras = ["compiler"]}
-grpcio = "^1.41.1"
 grpclib = "^0.4.7"
-python = "^3.9"
+python = "^3.11"
 requests = "^2.31.0"
-
-[tool.poetry.group.dev.dependencies]
-black = "^23.12.1"
 
 [build-system]
 build-backend = "poetry.core.masonry.api"
