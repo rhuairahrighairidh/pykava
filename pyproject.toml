@@ -4,6 +4,7 @@ dependencies = [
   "requests>=2.32.5",
 ]
 description = "A client for interacting with the kava chain"
+license = "Apache-2.0"
 name = "pykava"
 readme = "README.md"
 requires-python = ">=3.11"
