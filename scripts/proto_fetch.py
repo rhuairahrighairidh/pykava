@@ -119,30 +119,79 @@ def main():
     #     "third_party/proto/cosmos/base/v1beta1",
     #     "proto/cosmos/base/v1beta1",
     # )
+    # download_proto(
+    #     "Kava-Labs",
+    #     "kava",
+    #     kava_ref,
+    #     "third_party/proto/cosmos/bank",
+    #     "proto/cosmos/bank",
+    # )
+    # download_proto(
+    #     "Kava-Labs",
+    #     "kava",
+    #     kava_ref,
+    #     "third_party/proto/cosmos/msg",
+    #     "proto/cosmos/msg",
+    # )
+    # download_proto(
+    #     "Kava-Labs",
+    #     "kava",
+    #     kava_ref,
+    #     "third_party/proto/cosmos/tx",
+    #     "proto/cosmos/tx",
+    # )
+    # download_proto(
+    #     "Kava-Labs",
+    #     "kava",
+    #     kava_ref,
+    #     "third_party/proto/cosmos/crypto/multisig",
+    #     "proto/cosmos/crypto/multisig",
+    # )
+    # download_proto(
+    #     "Kava-Labs",
+    #     "kava",
+    #     kava_ref,
+    #     "third_party/proto/cosmos/base/abci",
+    #     "proto/cosmos/base/abci",
+    # )
+    # download_proto(
+    #     "Kava-Labs",
+    #     "kava",
+    #     kava_ref,
+    #     "third_party/proto/tendermint/types",
+    #     "proto/tendermint/types",
+    # )
+    # download_proto(
+    #     "Kava-Labs",
+    #     "kava",
+    #     kava_ref,
+    #     "third_party/proto/tendermint/crypto",
+    #     "proto/tendermint/crypto",
+    # )
+    # download_proto(
+    #     "Kava-Labs",
+    #     "kava",
+    #     kava_ref,
+    #     "third_party/proto/tendermint/version",
+    #     "proto/tendermint/version",
+    # )
     download_proto(
         "Kava-Labs",
         "kava",
         kava_ref,
-        "third_party/proto/cosmos/bank",
-        "proto/cosmos/bank",
-    )
-    download_proto(
-        "Kava-Labs",
-        "kava",
-        kava_ref,
-        "third_party/proto/cosmos/msg",
-        "proto/cosmos/msg",
+        "third_party/proto/tendermint/abci",
+        "proto/tendermint/abci",
     )
 
     # Kava Protos
 
-    download_proto(
-        "Kava-Labs",
-        "kava",
-        kava_ref,
-        "proto/kava/bep3",
-        "proto/kava/bep3",
-    )
+    # download_proto(
+    #     "Kava-Labs",
+    #     "kava",
+    #     kava_ref,
+    #     "proto/kava/bep3",
+    #     "proto/kava/bep3",
+    # )
 
 
 if __name__ == "__main__":

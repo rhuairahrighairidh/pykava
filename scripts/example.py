@@ -8,7 +8,8 @@ async def run_example():
     bankService = bank.QueryStub(channel)
 
     res = await bankService.all_balances(
-        bank.QueryAllBalancesRequest("kava1me2recm86t27c24q0kple0cdd5jlglqnqz9l3t")
+        bank.QueryAllBalancesRequest("kava1me2recm86t27c24q0kple0cdd5jlglqnqz9l3t"),
+        metadata={"x-cosmos-block-height": "5000000"},
     )
 
     channel.close()

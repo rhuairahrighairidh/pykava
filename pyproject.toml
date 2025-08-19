@@ -9,7 +9,7 @@ version = "0.1.0"
 [tool.poetry.dependencies]
 betterproto = {version = "v2.0.0b6", extras = ["compiler"]}
 grpclib = "^0.4.7"
-python = "^3.11"
+python = "^3.8"
 requests = "^2.31.0"
 
 [build-system]
