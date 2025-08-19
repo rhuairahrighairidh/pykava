@@ -1,7 +1,19 @@
 [project]
+dependencies = [
+  "pandas>=2.0.3",
+  "requests>=2.32.5",
+]
+description = "A client for interacting with the kava chain"
 name = "pykava"
-version = "0.1.0"
-description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.8"
-dependencies = []
+requires-python = ">=3.11"
+version = "0.1.0"
+
+[build-system]
+build-backend = "uv_build"
+requires = ["uv_build>=0.8.12,<0.9.0"]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.3.5",
+]
